@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import { MainLayout } from '@/components/layout/MainLayout';
 import { HeroSection } from './_components/HeroSection';
 import { FeaturedProducts } from './_components/FeaturedProducts';
 import { CategoryGrid } from './_components/CategoryGrid';
@@ -12,12 +13,12 @@ export const metadata: Metadata = {
 
 export default function HomePage() {
   return (
-    <>
+    <MainLayout>
       <HeroSection />
       <TrustBadges />
       <CategoryGrid />
       <FeaturedProducts />
       <LiveAuctions />
-    </>
+    </MainLayout>
   );
 }

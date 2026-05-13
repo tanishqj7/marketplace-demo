@@ -15,12 +15,15 @@ import { Badge } from '@/components/ui/badge';
 import { SlidersHorizontal, X, Search } from 'lucide-react';
 import { useState, useCallback } from 'react';
 import { useRouter } from 'next/navigation';
+import { MainLayout } from '@/components/layout/MainLayout';
 
 export default function SearchPage() {
   return (
-    <Suspense fallback={<div className="container mx-auto px-4 py-8"><div className="h-96 flex items-center justify-center text-muted-foreground">Loading search...</div></div>}>
-      <SearchContent />
-    </Suspense>
+    <MainLayout>
+      <Suspense fallback={<div className="container mx-auto px-4 py-8"><div className="h-96 flex items-center justify-center text-muted-foreground">Loading search...</div></div>}>
+        <SearchContent />
+      </Suspense>
+    </MainLayout>
   );
 }
 
